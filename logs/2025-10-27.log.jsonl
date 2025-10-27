@@ -1,0 +1,30 @@
+{"ts": "2025-10-27T07:54:02.672047Z", "event": "modified", "path": "sandbox\\test_docs\\doc1.txt"}
+{"ts": "2025-10-27T07:54:02.694043Z", "event": "modified", "path": "sandbox\\test_docs\\doc1.txt"}
+{"ts": "2025-10-27T07:54:02.695044Z", "event": "modified", "path": "sandbox\\test_docs\\doc1.txt"}
+t", "error": "[WinError 183] Cannot create a file when that file already exists: 'sandbox\\\\test_docs\\\\doc1.txt' -> 'sandbox\\\\test_docs\\\\doc1.txt.locked'"}
+{"ts": "2025-10-27T07:54:03.198407Z", "event": "modified", "path": "sandbox\\test_docs\\doc1.txt.locked"}
+{"ts": "2025-10-27T07:54:03.216419Z", "event": "modified", "path": "sandbox\\test_docs\\doc1.txt.locked"}
+{"ts": "2025-10-27T07:54:03.217406Z", "action": "simulated_lock", "target": "sandbox\\test_docs\\doc1.txt.locked.locked", "backup": "backups\\test_docs\\doc1.txt.locked.20251027T075403.bak"}
+{"ts": "2025-10-27T07:54:03.218360Z", "event": "modified", "path": "sandbox\\test_docs\\doc1.txt.locked"}
+{"ts": "2025-10-27T07:54:03.219407Z", "event": "moved", "src": "sandbox\\test_docs\\doc1.txt.locked", "dest": "sandbox\\test_docs\\doc1.txt.locked.locked"}
+{"ts": "2025-10-27T07:54:03.721080Z", "event": "modified", "path": "sandbox\\test_docs\\doc2.txt"}
+{"ts": "2025-10-27T07:54:03.728603Z", "alert": "high_activity", "mod_count": 8, "locked_count": 1}
+{"ts": "2025-10-27T07:54:03.746618Z", "action": "error_lock", "target": "sandbox\\test_docs\\doc2.txt", "error": "[WinError 183] Cannot create a file when that file already exists: 'sandbox\\\\test_docs\\\\doc2.txt' -> 'sandbox\\\\test_docs\\\\doc2.txt.locked'"}
+{"ts": "2025-10-27T07:54:03.821152Z", "event": "modified", "path": "sandbox\\test_docs\\doc2.txt"}
+{"ts": "2025-10-27T07:54:03.865821Z", "event": "modified", "path": "sandbox\\test_docs\\doc2.txt"}
+{"ts": "2025-10-27T07:54:03.871816Z", "action": "proc_terminated", "pid": 1960}
+{"ts": "2025-10-27T07:55:50.733263Z", "event": "modified", "path": "sandbox\\test_docs\\doc2.txt.locked"}
+{"ts": "2025-10-27T08:00:20.636343Z", "event": "modified", "path": "sandbox\\test_docs\\doc1.txt.locked.locked"}
+{"ts": "2025-10-27T08:14:11.688836Z", "action": "simulated_lock", "target": "sandbox\\test_docs\\doc1.txt.locked", "backup": "backups\\test_docs\\doc1.txt.20251027T081411.bak"}
+{"ts": "2025-10-27T08:14:11.688836Z", "event": "modified", "path": "sandbox\\test_docs\\doc1.txt"}
+{"ts": "2025-10-27T08:14:11.691382Z", "event": "modified", "path": "sandbox\\test_docs\\doc1.txt"}
+{"ts": "2025-10-27T08:14:11.694402Z", "event": "moved", "src": "sandbox\\test_docs\\doc1.txt", "dest": "sandbox\\test_docs\\doc1.txt.locked"}
+{"ts": "2025-10-27T08:14:12.199040Z", "event": "modified", "path": "sandbox\\test_docs\\doc1.txt.locked.locked"}
+{"ts": "2025-10-27T08:14:12.200576Z", "action": "simulated_lock", "target": "sandbox\\test_docs\\doc1.txt.locked.locked.locked", "backup": "backups\\test_docs\\doc1.txt.locked.locked.20251027T081412.bak"}
+{"ts": "2025-10-27T08:14:12.201591Z", "event": "modified", "path": "sandbox\\test_docs\\doc1.txt.locked.locked"}
+{"ts": "2025-10-27T08:14:12.202591Z", "event": "moved", "src": "sandbox\\test_docs\\doc1.txt.locked.locked", "dest": "sandbox\\test_docs\\doc1.txt.locked.locked.locked"}
+{"ts": "2025-10-27T08:14:12.443203Z", "alert": "high_activity", "mod_count": 6, "locked_count": 2}
+{"ts": "2025-10-27T08:14:12.716412Z", "action": "error_lock", "target": "sandbox\\test_docs\\doc2.txt", "error": "[WinError 183] Cannot create a file when that file already exists: 'sandbox\\\\test_docs\\\\doc2.txt' -> 'sandbox\\\\test_docs\\\\doc2.txt.locked'"}
+{"ts": "2025-10-27T08:14:12.789532Z", "event": "modified", "path": "sandbox\\test_docs\\doc2.txt"}
+{"ts": "2025-10-27T08:14:12.899064Z", "event": "modified", "path": "sandbox\\test_docs\\doc2.txt"}
+{"ts": "2025-10-27T08:14:12.904063Z", "action": "proc_terminated", "pid": 6160}
